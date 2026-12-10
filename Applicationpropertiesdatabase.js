@@ -1,5 +1,7 @@
 # Database Configuration
-spring.datasource.url=jdbc:mysql://localhost:3306/library_management?useSSL=false
+spring.datasource.url=
+https://github.com/MS789226/WEBAPPLICATIONCLASSASSINGMENT2.git
+/library_management?useSSL=false
 spring.datasource.username=root
 spring.datasource.password=yourpassword
 spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
